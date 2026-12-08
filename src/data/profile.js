@@ -19,8 +19,8 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    'Final-year B.Tech student in Artificial Intelligence & Data Science at Karunya Institute of Technology and Sciences (CGPA 7.1/10, 2023–2027), with a semester exchange at Lodz University of Technology, Poland (Mar–Jul 2026).',
-    'Hands-on with Java, Python, Spring Boot, Flask, Docker, Kubernetes and AWS. I have built microservices, secured CI/CD pipelines and role-based web applications, and AI agents with human-in-the-loop safeguards. I am now seeking a software engineering role.',
+    'I am a final-year B.Tech student in Artificial Intelligence & Data Science at Karunya Institute of Technology and Sciences (CGPA 7.1/10, 2023–2027), with a semester exchange at Lodz University of Technology, Poland (Mar–Jul 2026).',
+    'I build with Java, Python, Spring Boot, Flask, Docker, Kubernetes and AWS — microservices, role-based web applications, secured CI/CD pipelines, and agentic AI systems with human-in-the-loop safeguards. I care as much about what keeps a system trustworthy — tests, observability, and failing gracefully — as about the features themselves. I am now seeking a software engineering role.',
   ],
   quickFacts: [
     { label: 'Location', value: 'Coimbatore, Tamil Nadu' },

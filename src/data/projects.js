@@ -54,14 +54,14 @@ export const projects = [
     featured: false,
     title: 'AI-Powered College Helpdesk Automation System',
     summary:
-      'A role-based web application that routes student complaints through a database-driven workflow.',
-    stack: ['Flask', 'SQLite', 'Flask-SQLAlchemy', 'HTML', 'CSS', 'JavaScript'],
-    tags: ['Backend'],
+      'An agentic complaint desk where LLM agents triage, draft, self-critique and escalate student complaints — with a deterministic rules engine as an offline fallback.',
+    stack: ['Flask', 'LangGraph', 'Pydantic', 'SQLite', 'ChromaDB'],
+    tags: ['Backend', 'AI'],
     bullets: [
-      'Role-based application for student complaints with authentication.',
-      'Complaint categorisation, priority and status tracking.',
-      'Database-driven workflows for students, staff and administrators.',
+      'A LangGraph agent team handles intake with PII redaction, triage, resolution, a parallel duplicate check, critic reflection, supervision and escalation, then routes each case to the least-loaded staff member.',
+      'Five LangChain tools and ChromaDB retrieval over eight policy documents ground the replies; every complaint and agent run is persisted as a replayable trace.',
+      'Degrades gracefully by design — with no API key or a failing model it falls back to a keyword engine, sensitive cases always reach a human, and model output is validated with Pydantic.',
     ],
-    links: {},
+    links: { github: 'https://github.com/Aarthi035/ai-powered-college-helpdesk' },
   },
 ]

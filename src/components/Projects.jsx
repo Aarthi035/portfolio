@@ -91,7 +91,7 @@ export function Projects() {
   const standard = filtered.filter((project) => !project.featured)
 
   return (
-    <Section id="projects" eyebrow="Projects" title="Selected work">
+    <Section id="projects" eyebrow="Projects" title="Things I've built">
       <div
         role="group"
         aria-label="Filter projects by tag"
