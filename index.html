@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Arthi I | Software Engineer</title>
+    <meta
+      name="description"
+      content="Arthi I — Software Engineer focused on backend systems, microservices, secure CI/CD and cloud. Final-year B.Tech (AI & Data Science) student building well-tested APIs and DevOps pipelines."
+    />
+    <meta name="author" content="Arthi I" />
+    <meta name="theme-color" content="#080b1a" />
+    <link rel="canonical" href="https://YOUR-DOMAIN.example/" />
+
+    <!-- Open Graph / social preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Arthi I | Software Engineer" />
+    <meta
+      property="og:description"
+      content="Backend • Microservices • Cloud & DevOps. I build secure, well-tested backend systems and CI/CD pipelines, and add AI where it genuinely helps."
+    />
+    <meta property="og:image" content="https://YOUR-DOMAIN.example/profile_photo.png" />
+    <meta property="og:url" content="https://YOUR-DOMAIN.example/" />
+    <meta property="og:site_name" content="Arthi I" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Arthi I | Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Backend • Microservices • Cloud & DevOps. Secure, well-tested backend systems and CI/CD pipelines."
+    />
+    <meta name="twitter:image" content="https://YOUR-DOMAIN.example/profile_photo.png" />
+
+    <!-- Favicon uses the profile photo -->
+    <link rel="icon" type="image/png" href="./profile_photo.png" />
+    <link rel="apple-touch-icon" href="./profile_photo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Apply the saved theme before paint to avoid a flash of the wrong theme.
+      // Defaults to dark when nothing is stored.
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var isLight = stored === 'light';
+          document.documentElement.classList.toggle('dark', !isLight);
+          document.documentElement.classList.toggle('light', isLight);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------------------------------------------------------
+   Theme tokens. Channels are stored as "R G B" so Tailwind can apply opacity.
+   Dark is the default; add the `.light` class on <html> to switch.
+   --------------------------------------------------------------------------- */
+@layer base {
+  :root,
+  .dark {
+    --c-bg: 8 11 26; /* deep navy */
+    --c-surface: 15 20 44;
+    --c-elevated: 21 28 60;
+    --c-border: 36 44 80;
+    --c-text: 226 232 240;
+    --c-muted: 148 163 184;
+    --c-accent: 99 102 241; /* indigo */
+    --c-accent-strong: 79 70 229;
+    --c-secondary: 244 114 182; /* soft pink */
+  }
+
+  .light {
+    --c-bg: 247 248 252;
+    --c-surface: 255 255 255;
+    --c-elevated: 255 255 255;
+    --c-border: 226 232 240;
+    --c-text: 15 23 42;
+    --c-muted: 71 85 105;
+    --c-accent: 79 70 229;
+    --c-accent-strong: 67 56 202;
+    --c-secondary: 219 39 119;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-bg text-content font-sans antialiased;
+  }
+
+  /* Offset anchor targets so the sticky navbar doesn't cover section headings. */
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+
+  ::selection {
+    background-color: rgb(var(--c-accent) / 0.35);
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--c-accent));
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Thin gradient border used around the profile photo. */
+  .photo-frame {
+    background: linear-gradient(145deg, rgb(var(--c-accent)) 0%, rgb(var(--c-secondary)) 100%);
+  }
+}
