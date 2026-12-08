@@ -113,16 +113,16 @@ export function Hero() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="order-first justify-self-center lg:order-last"
         >
-          <div className="photo-frame rounded-[30px] p-[3px] shadow-glow">
+          <div className="photo-frame rounded-[34px] p-[3px] shadow-glow">
             <img
               src={assetUrl(profile.photo)}
               alt={profile.photoAlt}
-              width="320"
-              height="320"
+              width="360"
+              height="360"
               loading="eager"
               decoding="async"
-              className="h-[200px] w-[200px] rounded-[27px] bg-surface object-cover sm:h-[280px] sm:w-[280px] lg:h-[320px] lg:w-[320px]"
-              style={{ objectPosition: 'top center' }}
+              className="h-[220px] w-[220px] rounded-[31px] bg-surface object-cover sm:h-[300px] sm:w-[300px] lg:h-[340px] lg:w-[340px]"
+              style={{ objectPosition: 'center 18%' }}
             />
           </div>
         </motion.div>

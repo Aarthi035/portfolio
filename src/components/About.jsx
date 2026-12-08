@@ -20,12 +20,12 @@ export function About() {
             <img
               src={assetUrl(profile.photo)}
               alt={profile.photoAlt}
-              width="180"
-              height="180"
+              width="220"
+              height="220"
               loading="lazy"
               decoding="async"
-              className="h-[160px] w-[160px] rounded-[14px] bg-surface object-cover sm:h-[180px] sm:w-[180px]"
-              style={{ objectPosition: 'top center' }}
+              className="h-[200px] w-[200px] rounded-[14px] bg-surface object-cover sm:h-[220px] sm:w-[220px]"
+              style={{ objectPosition: 'center 15%' }}
             />
           </div>
 
